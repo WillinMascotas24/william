@@ -1,9 +1,11 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
 
+  { img: "images/bernedoodle.jpeg",nombre: "Bernedoodle", detalle: "Macho\n2 meses\n💰1000.00\nEnvios Nacionales." },
+  { img: "images/cliente_sch.jpeg", nombre: "Schnauzer", detalle: "Mascota tierna y maravillosa.🌟🌺" },
   { img: "images/caniche_apricot.jpeg",nombre: "Caniche Apricot", detalle: "Hembra\n2 meses\n💰850.00\nEnvios Nacionales." },
   { img: "images/Entrega Goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "Tu compañia incondicional en tus momentos más espléndidos.🌟🌺" },
-  { img: "images/goldendoodle.jpeg",nombre: "Goldendoodle", detalle: "Hembra\n2 meses\n💰850.00\nEnvios Nacionales." },
+  { img: "images/canichemini.jpeg",nombre: "Caniche Mini", detalle: "Macho\n2 meses\n💰280.00\nPronta entrega." },
   { img: "images/Entrega Pastor.jpeg", nombre: "Pastor Alemán", detalle: "Una espectacular entrega para una familia increíble. ❤️🐾" },
   { img: "images/Frensch Poodle M.jpeg",nombre: "Frenchs Poodle", detalle: "Machos\n2 meses\n💰280.00\nEnvios Nacionales." },
   { img: "images/Entrega Frensch - copia.jpeg", nombre: "Frensch Poodle", detalle: "¡Un compañero fiel llega a su nuevo hogar!" },
