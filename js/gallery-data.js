@@ -1,7 +1,7 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
 
-  { img: "images/entrega Peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
+  { img: "images/GOLDENDOODLE.jpeg", nombre: "Goldendoodle", detalle: "Macho\n2 meses\n💰650.00\nPago contraentrega" },
   { img: "images/Schnauzer H.jpeg",nombre: "Schnauzer", detalle: "Hembra y Macho\n2 meses\n💰350.00\nEnvios Nacionales." },
   { img: "images/Entrega Frensch - copia.jpeg", nombre: "Frensch Poodle", detalle: "¡Un compañero fiel llega a su nuevo hogar!" },
   { img: "images/Cockapoo.jpeg", nombre: "Cockapoo", detalle: "Macho\n2 meses\n💰1000.00\nEnvios Nacionales" },
