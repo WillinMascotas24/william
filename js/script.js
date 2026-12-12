@@ -1,5 +1,58 @@
 document.addEventListener('DOMContentLoaded', function () {
 
+  // Agrega o cambia aquí los nombres de tus imágenes guardadas en la carpeta img/.
+  var portadaSlides = [
+    { src: 'img/banner-1.jpeg', alt: 'Cachorros de Willin Mascotas' },
+    { src: 'img/banner-4.png', alt: 'Cachorros buscando un hogar' },
+    { src: 'img/banner-2.jpeg', alt: 'Cachorros de Willin Mascotas' },
+  ];
+  var carousel = document.getElementById('heroCarousel');
+  if (carousel) {
+    var track = document.getElementById('heroCarouselTrack');
+    var dots = document.getElementById('heroCarouselDots');
+    var currentSlide = 0;
+    var timer;
+
+    track.innerHTML = portadaSlides.map(function (slide, index) {
+      return '<div class="hero-carousel-slide" role="group" aria-roledescription="diapositiva" aria-label="' + (index + 1) + ' de ' + portadaSlides.length + '">' +
+        '<img src="' + slide.src + '" alt="' + slide.alt + '" onerror="this.onerror=null;this.src=\'images/portada.jpeg\'"' + (index ? ' loading="lazy"' : '') + '>' +
+      '</div>';
+    }).join('');
+    dots.innerHTML = portadaSlides.map(function (_, index) {
+      return '<button class="hero-carousel-dot" type="button" aria-label="Ir a imagen ' + (index + 1) + '" aria-current="' + (index === 0 ? 'true' : 'false') + '"></button>';
+    }).join('');
+
+    var dotButtons = dots.querySelectorAll('button');
+    function showSlide(index) {
+      currentSlide = (index + portadaSlides.length) % portadaSlides.length;
+      track.style.transform = 'translateX(-' + (currentSlide * 100) + '%)';
+      dotButtons.forEach(function (dot, dotIndex) {
+        dot.setAttribute('aria-current', dotIndex === currentSlide ? 'true' : 'false');
+      });
+    }
+    function restartTimer() {
+      window.clearInterval(timer);
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        timer = window.setInterval(function () { showSlide(currentSlide + 1); }, 3000);
+      }
+    }
+
+    carousel.querySelector('.hero-carousel-prev').addEventListener('click', function () {
+      showSlide(currentSlide - 1); restartTimer();
+    });
+    carousel.querySelector('.hero-carousel-next').addEventListener('click', function () {
+      showSlide(currentSlide + 1); restartTimer();
+    });
+    dotButtons.forEach(function (dot, index) {
+      dot.addEventListener('click', function () { showSlide(index); restartTimer(); });
+    });
+    carousel.addEventListener('mouseenter', function () { window.clearInterval(timer); });
+    carousel.addEventListener('mouseleave', restartTimer);
+    carousel.addEventListener('focusin', function () { window.clearInterval(timer); });
+    carousel.addEventListener('focusout', restartTimer);
+    restartTimer();
+  }
+
   var gallery = document.getElementById('gallery');
   if (gallery && typeof CACHORROS !== 'undefined') {
     gallery.innerHTML = CACHORROS.map(function (c) {

@@ -35,9 +35,14 @@
 
 <main id="top">
 
-  <!-- HERO: banner de foto -->
-  <section class="hero-banner bg-cream">
-    <div class="wrap"><img src="images/portada.jpeg" alt="Willin Mascotas"></div>
+  <!-- HERO: carrusel de portada. Reemplaza las rutas por tus archivos dentro de img/. -->
+  <section class="hero-banner bg-cream" aria-label="Galería destacada">
+    <div class="hero-carousel" id="heroCarousel" aria-roledescription="carrusel">
+      <div class="hero-carousel-track" id="heroCarouselTrack"></div>
+      <button class="hero-carousel-arrow hero-carousel-prev" type="button" aria-label="Imagen anterior">&#10094;</button>
+      <button class="hero-carousel-arrow hero-carousel-next" type="button" aria-label="Imagen siguiente">&#10095;</button>
+      <div class="hero-carousel-dots" id="heroCarouselDots" aria-label="Seleccionar imagen"></div>
+    </div>
   </section>
 
   <!-- HERO: texto + CTA + galería (misma sección en el sitio original) -->
