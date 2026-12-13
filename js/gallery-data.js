@@ -1,6 +1,7 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
 
+  { img: "images/Caniche apricot.jpeg",nombre: "Caniche Apricot", detalle: "Hembra\n2 meses\n💰800.00\nEnvios Nacionales." },
   { img: "images/bernedoodle.jpeg",nombre: "Bernedoodle", detalle: "Macho\n2 meses\n💰1000.00\nEnvios Nacionales." },
   { img: "images/cliente_sch.jpeg", nombre: "Schnauzer", detalle: "Mascota tierna y maravillosa.🌟🌺" },
   { img: "images/caniche_apricot.jpeg",nombre: "Caniche Apricot", detalle: "Hembra\n2 meses\n💰850.00\nEnvios Nacionales." },
@@ -13,7 +14,6 @@ const CACHORROS = [
   { img: "images/Entrega Frensch - copia.jpeg", nombre: "Frensch Poodle", detalle: "¡Un compañero fiel llega a su nuevo hogar!" },
   { img: "images/Cockapoo.jpeg", nombre: "Cockapoo", detalle: "Macho\n2 meses\n💰1000.00\nEnvios Nacionales" },
   { img: "images/entrega Peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
-  { img: "images/shihtzu.jpeg", nombre: "Shih Tzu", detalle: "Hembra\n2 meses\n💰400.00" },
   { img: "images/pug.jpeg", nombre: "Pug", detalle: "Macho\n2 meses\n💰350.00\nEnvios Nacionales" },
   { img: "images/Beagle H.jpeg", nombre: "Beagle", detalle: "Hembra\n2 meses\n💰350.00\nPago contra entrega." },
   { img: "images/cliente_golden.jpeg", nombre: "Goldendoodle", detalle: "Tu amigo ideal en temporada navideña" },
