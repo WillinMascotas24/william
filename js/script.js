@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // Agrega o cambia aquí los nombres de tus imágenes guardadas en la carpeta img/.
   var portadaSlides = [
     { src: 'img/banner-1.jpeg', alt: 'Cachorros de Willin Mascotas' },
-    { src: 'img/banner-4.png', alt: 'Cachorros buscando un hogar' },
+    { src: 'img/banner-4.jpeg', alt: 'Cachorros buscando un hogar' },
     { src: 'img/banner-2.jpeg', alt: 'Cachorros de Willin Mascotas' },
   ];
   var carousel = document.getElementById('heroCarousel');
