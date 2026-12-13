@@ -16,7 +16,7 @@ const CACHORROS = [
   { img: "images/shihtzu.jpeg", nombre: "Shih Tzu", detalle: "Hembra\n2 meses\n💰400.00" },
   { img: "images/pug.jpeg", nombre: "Pug", detalle: "Macho\n2 meses\n💰350.00\nEnvios Nacionales" },
   { img: "images/Beagle H.jpeg", nombre: "Beagle", detalle: "Hembra\n2 meses\n💰350.00\nPago contra entrega." },
-  { img: "images/Caniche Ojos Claros.jpeg", nombre: "Caniche Ojos Claros", detalle: "Macho\n2 meses\n💰280.00\nPago contra entrega." },
+  { img: "images/cliente_golden.jpeg", nombre: "Goldendoodle", detalle: "Tu amigo ideal en temporada navideña" },
   { img: "images/maltipoo_apricot.jpeg", nombre: "Maltipoo", detalle: "Hembra\n4 meses\n💰1200.00" },
   { img: "images/Entrega Caniche 2.jpeg", nombre: "Caniche Mini", detalle: "Convivir con tu amigo leal de 4 patas 🐾" },
   { img: "images/cliente_shihtzu.jpeg", nombre: "Shih Tzu", detalle: "Una pequeña huella que llega al corazón." },
