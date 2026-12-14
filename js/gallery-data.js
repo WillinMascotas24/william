@@ -17,7 +17,7 @@ const CACHORROS = [
   { img: "images/entrega Peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
   { img: "images/Beagle H.jpeg", nombre: "Beagle", detalle: "Hembra\n2 meses\n💎350.00\nPago contra entrega." },
   { img: "images/cliente_golden.jpeg", nombre: "Goldendoodle", detalle: "Tu amigo ideal en temporada navideña" },
-  { img: "images/maltipoo_apricot.jpeg", nombre: "Maltipoo", detalle: "Hembra\n4 meses\n💎1200.00" },
+  { img: "images/maltipoo_apricot.jpeg", nombre: "Maltipoo", detalle: "Hembra\n2 meses\n💎1200.00" },
   { img: "images/Entrega Caniche 2.jpeg", nombre: "Caniche Mini", detalle: "Convivir con tu amigo leal de 4 patas 🐾" },
   { img: "images/cliente_shihtzu.jpeg", nombre: "Shih Tzu", detalle: "Una pequeña huella que llega al corazón." },
   { img: "images/Pequines Entrega.jpg", nombre: "Pequinés", detalle: "Maravillosa pequeña que llega a su nuevo hogar. ❤️🐾" },
