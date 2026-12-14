@@ -3,9 +3,9 @@ const CACHORROS = [
   
   { img: "images/american.jpeg",nombre: "American Bully Pocket", detalle: "Hembra y Macho\n2 meses\n💎650.00\nMétodo de pagos (Transferencia, PayPhone)." },
   { img: "images/cliente_sna.jpeg", nombre: "Schnauzer", detalle: "❤️La maravillosa unión de esta familia🐾" },
-  { img: "images/maltipoo.jpeg",nombre: "Maltipoo", detalle: "Macho\n2 meses\n💎750.00\nEnvios Nacionales." },
-  { img: "images/bernedoodle.jpeg",nombre: "Bernedoodle", detalle: "Macho\n2 meses\n💎1000.00\nEnvios Nacionales." },
+  { img: "images/huron.jpeg",nombre: "Húron", detalle: "Macho\n💎1300.00\nIncluye microchip y sus vacunas." },
   { img: "images/cliente_sch.jpeg", nombre: "Schnauzer", detalle: "Mascota tierna y maravillosa.🌟🌺" },
+  { img: "images/bernedoodle.jpeg",nombre: "Bernedoodle", detalle: "Macho\n2 meses\n💎1000.00\nEnvios Nacionales." },
   { img: "images/Entrega Goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "Tu compañia incondicional en tus momentos más espléndidos.🌟🌺" },
   { img: "images/canichemini.jpeg",nombre: "Caniche Mini", detalle: "Macho\n2 meses\n💎280.00" },
   { img: "images/Entrega Pastor.jpeg", nombre: "Pastor Alemán", detalle: "Una espectacular entrega para una familia increíble. ❤️🐾" },
