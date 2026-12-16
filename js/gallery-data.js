@@ -20,7 +20,7 @@ const CACHORROS = [
   { img: "images/maltipoo_apricot.jpeg", nombre: "Maltipoo", detalle: "Hembra\n2 meses\n💎Precio:800.00" },
   { img: "images/cliente_esfingue.jpg", nombre: "Gato Esfinge", detalle: "Traslado Cali-Ipiales¡Un compañero fiel llega a su nuevo hogar!" },
   { img: "images/Entrega Frensch - copia.jpeg", nombre: "Frensch Poodle", detalle: "¡Un compañero fiel llega a su nuevo hogar!" },
-  { img: "images/entrega Peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
+  { img: "images/entrega peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
   { img: "images/cliente_golden.jpeg", nombre: "Goldendoodle", detalle: "Tu amigo ideal en temporada navideña" },
   { img: "images/cliente_pug.jpeg", nombre: "Pug Carlino", detalle: "Talento y encanto en cada gesto. 🐾" },
   { img: "images/Entrega Pastor.jpeg", nombre: "Pastor Alemán", detalle: "Una espectacular entrega para una familia increíble. ❤️🐾" },
