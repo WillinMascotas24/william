@@ -1,8 +1,9 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
   
-  { img: "images/goldendoodle2.jpeg",nombre: "Goldendoodle Rojizo", detalle: "Macho\n2 meses\n💎Precio:1300.00\nEnvios Nacionales Internacionales" },
+  { img: "images/goldendoodle_choco.jpeg",nombre: "Goldendoodle Chocolate", detalle: "Macho\n2 meses\n💎Precio:1500.00"},
   { img: "images/american.jpeg",nombre: "American Bully Pocket", detalle: "Hembra y Macho\n3 meses\n💎Precio:650.00\nMétodo de pagos (Transferencia, PayPhone)." },
+  { img: "images/goldendoodle-2.jpeg",nombre: "Goldendoodle Rojizo", detalle: "Macho\n2 meses\n💎Precio:1300.00\nEnvios Nacionales Internacionales" },
   { img: "images/pekeface.jpeg",nombre: "Gato Persa Peke Face", detalle: "Hembra\n2 meses\n💎Precio:650.00\nEnvios Nacionales Internacionales" },
   { img: "images/shihtzu.jpeg",nombre: "Shih Tzu", detalle: "Hembra\n2 meses\n💎Precio:400.00"},
   { img: "images/canichemacho.jpeg",nombre: "Caniche", detalle: "Macho\n2 meses\n💎Precio:280.00" },
@@ -18,9 +19,11 @@ const CACHORROS = [
   { img: "images/pug.jpeg", nombre: "Pug", detalle: "Macho\n2 meses\n💎Precio:350.00\nEnvios Nacionales" },
   { img: "images/Beagle H.jpeg", nombre: "Beagle", detalle: "Hembra\n2 meses\n💎Precio:350.00\nPago contra entrega." },
   { img: "images/maltipoo_apricot.jpeg", nombre: "Maltipoo", detalle: "Hembra\n2 meses\n💎Precio:800.00" },
-  { img: "images/cliente_esfingue.jpg", nombre: "Gato Esfinge", detalle: "Traslado Cali-Ipiales¡Un compañero fiel llega a su nuevo hogar!" },
+  { img: "images/entrega-golden.jpg", nombre: "Golden Retriever", detalle: "Maravilloso golden retriever que llega a su nuevo hogar a partir de Willin Mascotas. ❤️🐾" },
+  { img: "images/entrega_caniche.jpeg", nombre: "Caniche", detalle: "Una increíble entrega en Quito, Ecuador." },
+  { img: "images/cliente_esfingue.jpg", nombre: "Gato Esfinge", detalle: "Traslado Cali-Ipiales. ¡Un compañero fiel llega a su nuevo hogar!" },
   { img: "images/Entrega Frensch - copia.jpeg", nombre: "Frensch Poodle", detalle: "¡Un compañero fiel llega a su nuevo hogar!" },
-  { img: "images/entrega peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
+  { img: "images/entrega-peru .jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
   { img: "images/cliente_golden.jpeg", nombre: "Goldendoodle", detalle: "Tu amigo ideal en temporada navideña" },
   { img: "images/cliente_pug.jpeg", nombre: "Pug Carlino", detalle: "Talento y encanto en cada gesto. 🐾" },
   { img: "images/Entrega Pastor.jpeg", nombre: "Pastor Alemán", detalle: "Una espectacular entrega para una familia increíble. ❤️🐾" },
