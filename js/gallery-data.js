@@ -1,7 +1,12 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
   
-  { img: "images/american.jpeg",nombre: "American Bully Pocket", detalle: "Hembra y Macho\n2 meses\n💎650.00\nMétodo de pagos (Transferencia, PayPhone)." },
+  { img: "images/american.jpeg",nombre: "American Bully Pocket", detalle: "Hembra y Macho\n3 meses\n💎650.00\nMétodo de pagos (Transferencia, PayPhone)." },
+  { img: "images/cliente_shihtzu2.jpeg", nombre: "Shih Tzu", detalle: "❤️Willin Mascotas: Dónde encontrarás tu amigo ideal🐾" },
+  { img: "images/pekeface.jpeg",nombre: "Gato Persa Peke Face", detalle: "Hembra\n2 meses\n💎650.00\nEnvios Nacionales Internacionales" },
+  { img: "images/shihtzu.jpeg",nombre: "Shih Tzu", detalle: "Hembra\n2 meses\n💎400.00"},
+  { img: "images/canichemacho.jpeg",nombre: "Caniche", detalle: "Macho\n2 meses\n💎280.00" },
+  { img: "images/dollface.jpeg",nombre: "Gato Persa Doll Face", detalle: "Macho\n2 meses\n💎450.00" },
   { img: "images/cliente_sna.jpeg", nombre: "Schnauzer", detalle: "❤️La maravillosa unión de esta familia🐾" },
   { img: "images/huron.jpeg",nombre: "Húron", detalle: "Macho\n💎1300.00\nIncluye microchip y sus vacunas." },
   { img: "images/cliente_sch.jpeg", nombre: "Schnauzer", detalle: "Mascota tierna y maravillosa.🌟🌺" },
