@@ -12,7 +12,7 @@ const CACHORROS = [
   { img: "images/bernedoodle.jpeg",nombre: "Bernedoodle", detalle: "Macho\n2 meses\n💎Precio:1000.00\nEnvios Nacionales." },
   { img: "images/maltipoohembra.jpeg",nombre: "Maltipoo", detalle: "Hembra\n2 meses\n💎Precio:800.00"},
   { img: "images/bulldog.jpeg",nombre: "Bulldog Fránces Vaquita", detalle: "Macho\n2 meses\n💎Precio:550.00" },
-  { img: "images/teckel.jpeg",nombre: "Teckel", detalle: "Macho\n2 meses\n💎Precio:240.00" },
+  { img: "images/teckel-2.jpeg",nombre: "Teckel", detalle: "Macho\n2 meses\n💎Precio:240.00" },
   { img: "images/canichemini.jpeg",nombre: "Caniche Mini", detalle: "Macho\n2 meses\n💎Precio:280.00" },
   { img: "images/chihuahua.jpeg",nombre: "Chihuahua Mini Cabeza de Manzana", detalle: "Macho\n2 meses\n💎Precio:650.00\nEnvios Nacionales." },
   { img: "images/goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "Macho\n2 meses\n💎Precio:650.00\nPago contraentrega" },
