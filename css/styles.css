@@ -11,8 +11,8 @@
   --color-white: #ffffff;
   --color-cream: #eef6e7;
   --color-gray: #eff3ea;
-  --color-pink: #81FF62;
-  --color-accent: #81FF62;
+  --color-pink: #0055D4;
+  --color-accent: #0055D4;
   --color-badge: #dcefce;
 
   --font-heading: "Bitter", Georgia, "Times New Roman", serif;
@@ -136,6 +136,12 @@ section { padding: 72px 0; }
 
 /* ---------- Hero ---------- */
 .hero-banner { padding: 24px 0 0; }
+.hero-banner > img {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 42vw, 560px);
+  object-fit: cover;
+}
 .hero-carousel {
   position: relative;
   width: 100%;
