@@ -32,6 +32,14 @@ const CACHORROS = [
     fotos: ["img/golden_rojo.jpeg", "img/golden_rojo2.jpeg", "img/golden_rojo3.jpeg"],
     caracter: "Social, inteligente y afectuoso" },
 
+  { img: "images/bernedoodle.jpeg",
+    nombre: "Bernedoodle", 
+    detalle: "Macho\n2 meses", 
+    precio: 1000, 
+    tamano: "Mediana", 
+    video: "", 
+    caracter: "Amable, paciente y leal" },
+
   { img: "images/pekeface.jpeg",
     nombre: "Gato Persa Peke Face", 
     detalle: "Hembra\n2 meses", 
@@ -51,10 +59,10 @@ const CACHORROS = [
 
   { img: "images/shihtzu.jpeg",
     nombre: "Shih Tzu", 
-    detalle: "Hembra\n2 meses\n💎Precio:400.00", 
+    detalle: "Macho\n2 meses\n💎Precio:400.00", 
     precio: 400, 
     tamano: "Pequeña", 
-    video: "videos/shih_tzu.mp4", 
+    video: "", 
     caracter: "Amigable y juguetón" },
 
   { img: "images/dollface.jpeg",
@@ -81,14 +89,6 @@ const CACHORROS = [
     video: "", 
     caracter: "Curioso y activo" },
 
-  { img: "images/bernedoodle.jpeg",
-    nombre: "Bernedoodle", 
-    detalle: "Macho\n2 meses", 
-    precio: 1000, 
-    tamano: "Mediana", 
-    video: "", 
-    caracter: "Amable, paciente y leal" },
-
   { img: "images/golden_hembra.jpeg",
     nombre: "Golden Retriever", 
     detalle: "Hembra\n2 meses", 
@@ -98,7 +98,7 @@ const CACHORROS = [
     caracter: "Tranquilo y cariñoso" },
 
   { img: "images/maltipoohembra.jpeg",
-    nombre: "Maltipoo", 
+    nombre: "Maltipoo Apricot", 
     detalle: "Hembra\n2 meses", 
     precio: 800, 
     tamano: "Pequeña", 
