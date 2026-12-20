@@ -70,7 +70,7 @@ const CACHORROS = [
     detalle: "Hembra\n2 meses\n💎Precio:280.00", 
     precio: 280, 
     tamano: "Pequeña", 
-    video: "caniche.mp4", 
+    video: "videos/caniche.mp4", 
     caracter: "Inteligente y sociable" },
 
   { img: "images/huron.jpeg",
@@ -94,7 +94,7 @@ const CACHORROS = [
     detalle: "Hembra\n2 meses", 
     precio: 350, 
     tamano: "Mediana", 
-    video: "golden_hembra.mp4",
+    video: "videos/golden_hembra.mp4",
     caracter: "Tranquilo y cariñoso" },
 
   { img: "images/maltipoohembra.jpeg",
