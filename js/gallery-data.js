@@ -65,6 +65,15 @@ const CACHORROS = [
     video: "", 
     caracter: "Amigable y juguetón" },
 
+  { img: "images/goldendoodle_hembra.jpeg",
+    nombre: "Goldendoodle Mini", 
+    detalle: "Hembra\n2 meses", 
+    precio: 1000, 
+    tamano: "Pequeña", 
+    video: "", 
+    fotos: ["img/golden_hembra.jpeg", "img/golden_hembra2.jpeg", "img/golden_hembra3.jpeg"],
+    caracter: "Social, inteligente y afectuoso" },
+
   { img: "images/dollface.jpeg",
     nombre: "Gato Persa Doll Face", 
     detalle: "Macho\n2 meses\n💎Precio:450.00", 
@@ -113,6 +122,14 @@ const CACHORROS = [
     video: "", 
     caracter: "Tranquilo y divertido" },
 
+  { img: "images/maltipoo.jpeg",
+    nombre: "Maltipoo", 
+    detalle: "Macho\n2 meses", 
+    precio: 650, 
+    tamano: "Pequeña", 
+    video: "", 
+    caracter: "Cariñoso y juguetón" },
+
   { img: "images/teckel-2.jpeg",
     nombre: "Teckel", 
     detalle: "Macho\n2 meses", 
@@ -136,6 +153,15 @@ const CACHORROS = [
     tamano: "Pequeña", 
     video: "", 
     caracter: "Alerto y leal" },
+
+  { img: "images/maltipoo_hembra.jpeg",
+    nombre: "Maltipoo", 
+    detalle: "Hembra\n2 meses", 
+    precio: 650, 
+    tamano: "Pequeña", 
+    video: "", 
+    fotos: ["img/maltipoo_hembra2.jpeg", "img/maltipoo_hembra3.jpeg"],
+    caracter: "Cariñoso y juguetón" },
 
   { img: "images/goldendoodle.jpeg", 
     nombre: "Goldendoodle", 
