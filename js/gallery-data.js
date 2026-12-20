@@ -19,7 +19,7 @@ const CACHORROS = [
     detalle: "Macho\n3 meses", 
     precio: 650, 
     tamano: "Mediana", 
-    video: "", 
+    video: "videos/american_bully.mp4", 
     fotos: ["img/american2.jpeg", "img/american.jpeg", "img/american3.jpeg"],
     caracter: "Fiel, tranquilo y protector" },
 
@@ -38,6 +38,15 @@ const CACHORROS = [
     precio: 650, 
     tamano: "Pequeña", 
     video: "",
+    caracter: "Tranquilo y cariñoso" },
+
+  { img: "images/goldendoodle_crema.jpeg",
+    nombre: "Goldendoodle Crema", 
+    detalle: "Hembra\n2 meses", 
+    precio: 650, 
+    tamano: "Mediana", 
+    video: "",
+    fotos: ["img/goldendoodle_crema2.jpeg", "img/goldendoodle_crema3.jpeg", "img/goldendoodle_crema4.jpeg"],
     caracter: "Tranquilo y cariñoso" },
 
   { img: "images/shihtzu.jpeg",
@@ -61,7 +70,7 @@ const CACHORROS = [
     detalle: "Hembra\n2 meses\n💎Precio:280.00", 
     precio: 280, 
     tamano: "Pequeña", 
-    video: "", 
+    video: "caniche.mp4", 
     caracter: "Inteligente y sociable" },
 
   { img: "images/huron.jpeg",
@@ -79,6 +88,14 @@ const CACHORROS = [
     tamano: "Mediana", 
     video: "", 
     caracter: "Amable, paciente y leal" },
+
+  { img: "images/golden_hembra.jpeg",
+    nombre: "Golden Retriever", 
+    detalle: "Hembra\n2 meses", 
+    precio: 350, 
+    tamano: "Mediana", 
+    video: "golden_hembra.mp4",
+    caracter: "Tranquilo y cariñoso" },
 
   { img: "images/maltipoohembra.jpeg",
     nombre: "Maltipoo", 
