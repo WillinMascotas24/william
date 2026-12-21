@@ -57,13 +57,7 @@ const CACHORROS = [
     fotos: ["img/goldendoodle_crema2.jpeg", "img/goldendoodle_crema3.jpeg", "img/goldendoodle_crema4.jpeg"],
     caracter: "Tranquilo y cariñoso" },
 
-  { img: "images/shihtzu.jpeg",
-    nombre: "Shih Tzu", 
-    detalle: "Macho\n2 meses\n💎Precio:400.00", 
-    precio: 400, 
-    tamano: "Pequeña", 
-    video: "", 
-    caracter: "Amigable y juguetón" },
+
 
   { img: "images/goldendoodle_hembra.jpeg",
     nombre: "Goldendoodle Mini", 
@@ -179,15 +173,6 @@ const CACHORROS = [
     fotos: ["img/bernedoodle_hembra2.jpeg", "img/bernedoodle_hembra3.jpeg"],
     caracter: "Activo y sociable" },
 
-  { img: "images/Caniche apricot.jpeg",
-    nombre: "Caniche Apricot", 
-    detalle: "Hembra\n2 meses", 
-    precio: 850, 
-    tamano: "Pequeña", 
-    video: "", 
-    fotos: ["img/caniche_apricot2.jpeg", "img/caniche_apricot3.jpeg", "img/caniche_apricot4.jpeg"],
-    caracter: "Activo y sociable" },
-
   { img: "images/pug.jpeg", 
     nombre: "Pug", 
     detalle: "Macho\n2 meses", 
@@ -196,13 +181,7 @@ const CACHORROS = [
     video: "", 
     caracter: "Divertido y cariñoso" },
 
-  { img: "images/Beagle H.jpeg", 
-    nombre: "Beagle", 
-    detalle: "Hembra\n2 meses", 
-    precio: 350, 
-    tamano: "Mediana", 
-    video: "", 
-    caracter: "Curioso y alegre" },
+
 
 /////////////////////////////////////////////////////////
       //INICIAN LAS ENTREGAS DE CACHORROS SOLAMENTE 
