@@ -5,6 +5,15 @@ const CACHORROS = [
   // video puede ser una ruta local (por ejemplo "videos/nombre.mp4") o una URL de YouTube/Vimeo.
   // fotos es opcional: agrega imágenes adicionales al carrusel de la foto principal.
   // Ejemplo: fotos: ["img/foto-1.jpg", "img/foto-2.jpg"]
+
+    { img: "images/cocker.jpeg",
+    nombre: "Cocker Spaniel Dorado", 
+    detalle: "Machos\n2 meses", 
+    precio: 450, 
+    tamano: "Pequeña", 
+    video: "videos/cocker.mp4", 
+    caracter: "Tranquilo y cariñoso", },
+
   { img: "images/goldendoodle_choco.jpeg",
     nombre: "Goldendoodle Mini Chocolate", 
     detalle: "Macho\n2 meses", 
