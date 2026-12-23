@@ -11,7 +11,7 @@ const CACHORROS = [
     detalle: "Machos\n2 meses", 
     precio: 450, 
     tamano: "Pequeña", 
-    video: "videos/cocker.mp4", 
+    video: " ", 
     caracter: "Tranquilo y cariñoso", },
 
   { img: "images/goldendoodle_choco.jpeg",
