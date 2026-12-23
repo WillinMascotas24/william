@@ -101,13 +101,7 @@ const CACHORROS = [
     video: "", 
     caracter: "Curioso y activo" },
 
-  { img: "images/golden_hembra.jpeg",
-    nombre: "Golden Retriever", 
-    detalle: "Hembra\n2 meses", 
-    precio: 350, 
-    tamano: "Mediana", 
-    video: "videos/golden_hembra.mp4",
-    caracter: "Tranquilo y cariñoso" },
+
 
   { img: "images/maltipoohembra.jpeg",
     nombre: "Maltipoo Apricot", 
@@ -125,13 +119,6 @@ const CACHORROS = [
     video: "", 
     caracter: "Tranquilo y divertido" },
 
-  { img: "images/maltipoo.jpeg",
-    nombre: "Maltipoo", 
-    detalle: "Macho\n2 meses", 
-    precio: 650, 
-    tamano: "Pequeña", 
-    video: "", 
-    caracter: "Cariñoso y juguetón" },
 
   { img: "images/teckel-2.jpeg",
     nombre: "Teckel", 
