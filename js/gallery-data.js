@@ -89,6 +89,15 @@ const CACHORROS = [
     video: "videos/caniche.mp4", 
     caracter: "Inteligente y sociable" },
 
+  { img: "images/goldendoodle_mini.jpeg",
+    nombre: "Goldendoodle Mini", 
+    detalle: "Hembra\n2 meses", 
+    precio: 1000, 
+    tamano: "Mediana", 
+    video: "", 
+    fotos: ["img/goldendoodle_mini2.jpeg", "img/goldendoodle_mini3.jpeg", "img/goldendoodle_mini4.jpeg"],
+    caracter: "Imperativo y tierna" },
+
   { img: "images/huron.jpeg",
     nombre: "Húron", 
     detalle: "Macho\nIncluye microchip y sus vacunas.", 
@@ -137,7 +146,7 @@ const CACHORROS = [
     detalle: "Hembra\n2 meses", 
     precio: 650, 
     tamano: "Pequeña", 
-    video: "maltipoo.mp4", 
+    video: "videos/maltipoo.mp4", 
     fotos: ["img/maltipoo_hembra2.jpeg", "img/maltipoo_hembra3.jpeg"],
     caracter: "Cariñoso y juguetón" },
 
@@ -162,7 +171,7 @@ const CACHORROS = [
     detalle: "Macho\n2 meses", 
     precio: 350, 
     tamano: "Pequeña", 
-    video: "pug.mp4", 
+    video: "videos/pug.mp4", 
     caracter: "Divertido y cariñoso" },
 
   { img: "images/caniche_hembra.jpeg",
