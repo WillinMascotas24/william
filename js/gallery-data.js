@@ -23,6 +23,14 @@ const CACHORROS = [
     fotos: ["img/golden_choco.jpeg", "img/golden_choco2.jpeg",   "img/golden_choco3.jpeg"],
     caracter: "Inteligente, activo y cariñoso", },
 
+    { img: "images/maltipoo_hembra2.jpeg",
+    nombre: "Maltipoo", 
+    detalle: "Hembra\n2 meses\n💎Precio:650.00", 
+    precio: 650, 
+    tamano: "Pequeña", 
+    video: "", 
+    caracter: "Inteligente y tierno" },
+
   { img: "images/american.jpeg",
     nombre: "American Bully Pocket", 
     detalle: "Macho\n3 meses", 
@@ -57,25 +65,13 @@ const CACHORROS = [
     video: "",
     caracter: "Tranquilo y cariñoso" },
 
-  { img: "images/goldendoodle_crema.jpeg",
-    nombre: "Goldendoodle Crema", 
-    detalle: "Hembra\n2 meses", 
+  { img: "images/goldendoodle2.jpeg",
+    nombre: "Goldendoodle", 
+    detalle: "Macho\n2 meses", 
     precio: 650, 
     tamano: "Mediana", 
-    video: "",
-    fotos: ["img/goldendoodle_crema2.jpeg", "img/goldendoodle_crema3.jpeg", "img/goldendoodle_crema4.jpeg"],
-    caracter: "Tranquilo y cariñoso" },
-
-
-
-  { img: "images/goldendoodle_hembra.jpeg",
-    nombre: "Goldendoodle Mini", 
-    detalle: "Hembra\n2 meses", 
-    precio: 1000, 
-    tamano: "Pequeña", 
-    video: "", 
-    fotos: ["img/golden_hembra.jpeg", "img/golden_hembra2.jpeg", "img/golden_hembra3.jpeg"],
-    caracter: "Social, inteligente y afectuoso" },
+    video: "goldendoodle2.mp4", 
+    caracter: "Cariñoso y juguetón" },
 
   { img: "images/dollface.jpeg",
     nombre: "Gato Persa Doll Face", 
@@ -120,14 +116,6 @@ const CACHORROS = [
     caracter: "Tranquilo y divertido" },
 
 
-  { img: "images/teckel-2.jpeg",
-    nombre: "Teckel", 
-    detalle: "Macho\n2 meses", 
-    precio: 240, 
-    tamano: "Pequeña", 
-    video: "", 
-    caracter: "Valiente y curioso" },
-
   { img: "images/canichemini.jpeg",
     nombre: "Caniche Mini",
     detalle: "Macho\n2 meses", 
@@ -149,7 +137,7 @@ const CACHORROS = [
     detalle: "Hembra\n2 meses", 
     precio: 650, 
     tamano: "Pequeña", 
-    video: "", 
+    video: "maltipoo.mp4", 
     fotos: ["img/maltipoo_hembra2.jpeg", "img/maltipoo_hembra3.jpeg"],
     caracter: "Cariñoso y juguetón" },
 
@@ -174,9 +162,26 @@ const CACHORROS = [
     detalle: "Macho\n2 meses", 
     precio: 350, 
     tamano: "Pequeña", 
-    video: "", 
+    video: "pug.mp4", 
     caracter: "Divertido y cariñoso" },
 
+  { img: "images/caniche_hembra.jpeg",
+    nombre: "Caniche", 
+    detalle: "Hembra\n2 meses\n💎Precio:280.00", 
+    precio: 280, 
+    tamano: "Pequeña", 
+    video: "videos/dollface.mp4", 
+    fotos: ["img/caniche2.jpeg", "img/caniche3.jpeg"],
+    caracter: "Cariñoso y tranquilo" },
+
+  { img: "images/pekeface2.jpeg",
+    nombre: "Gato Persa Peke Face", 
+    detalle: "Macho\n2 meses", 
+    precio: 650, 
+    tamano: "Pequeña", 
+    video: "", 
+    fotos: ["img/pekeface4.jpeg", "img/pekeface3.jpeg"],
+    caracter: "Amable, paciente y leal" },
 
 
 /////////////////////////////////////////////////////////
