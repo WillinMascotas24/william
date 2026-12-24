@@ -8,10 +8,11 @@ const CACHORROS = [
 
     { img: "images/cocker.jpeg",
     nombre: "Cocker Spaniel Dorado", 
-    detalle: "Machos\n2 meses", 
+    detalle: "Machos y Hembras\n2 meses", 
     precio: 450, 
     tamano: "Pequeña", 
-    video: " ", 
+    video: "videos/cocker.mp4",
+    fotos: ["img/cocker2.jpeg", "img/cocker3.jpeg"], 
     caracter: "Tranquilo y cariñoso", },
 
   { img: "images/goldendoodle_choco.jpeg",
