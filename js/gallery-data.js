@@ -15,6 +15,15 @@ const CACHORROS = [
     fotos: ["img/cocker2.jpeg", "img/cocker3.jpeg"], 
     caracter: "Tranquilo y cariñoso", },
 
+  { img: "images/bernedoodle_hembra.jpeg",
+    nombre: "Bernedoodle Mini", 
+    detalle: "Hembra\n2 meses", 
+    precio: 1000, 
+    tamano: "Mediana", 
+    video: "", 
+    fotos: ["img/bernedoodle_hembra2.jpeg", "img/bernedoodle_hembra3.jpeg"],
+    caracter: "Activo y sociable" },
+
   { img: "images/goldendoodle_choco.jpeg",
     nombre: "Goldendoodle Mini Chocolate", 
     detalle: "Macho\n2 meses", 
@@ -51,7 +60,7 @@ const CACHORROS = [
     caracter: "Social, inteligente y afectuoso" },
 
   { img: "images/bernedoodle.jpeg",
-    nombre: "Bernedoodle", 
+    nombre: "Bernedoodle Mini", 
     detalle: "Macho\n2 meses", 
     precio: 1000, 
     tamano: "Mediana", 
@@ -122,7 +131,7 @@ const CACHORROS = [
     detalle: "Macho\n2 meses", 
     precio: 550, 
     tamano: "Mediana", 
-    video: "", 
+    video: "videos/bulldog.mp4", 
     caracter: "Tranquilo y divertido" },
 
 
@@ -158,15 +167,6 @@ const CACHORROS = [
     tamano: "Mediana", video: "", 
     caracter: "Sociable y inteligente" },
 
-  { img: "images/bernedoodle_hembra.jpeg",
-    nombre: "Bernedoodle", 
-    detalle: "Hembra\n2 meses", 
-    precio: 1000, 
-    tamano: "Mediana", 
-    video: "", 
-    fotos: ["img/bernedoodle_hembra2.jpeg", "img/bernedoodle_hembra3.jpeg"],
-    caracter: "Activo y sociable" },
-
   { img: "images/pug.jpeg", 
     nombre: "Pug", 
     detalle: "Macho\n2 meses", 
@@ -180,7 +180,7 @@ const CACHORROS = [
     detalle: "Hembra\n2 meses\n💎Precio:280.00", 
     precio: 280, 
     tamano: "Pequeña", 
-    video: "videos/dollface.mp4", 
+    video: "", 
     fotos: ["img/caniche2.jpeg", "img/caniche3.jpeg"],
     caracter: "Cariñoso y tranquilo" },
 
