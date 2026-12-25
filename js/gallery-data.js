@@ -134,15 +134,6 @@ const CACHORROS = [
     video: "videos/bulldog.mp4", 
     caracter: "Tranquilo y divertido" },
 
-
-  { img: "images/canichemini.jpeg",
-    nombre: "Caniche Mini",
-    detalle: "Macho\n2 meses", 
-    precio: 280, 
-    tamano: "Pequeña", 
-    video: "", 
-    caracter: "Inteligente y afectuoso" },
-
   { img: "images/chihuahua.jpeg",
     nombre: "Chihuahua Mini Cabeza de Manzana", 
     detalle: "Macho\n2 meses", 
