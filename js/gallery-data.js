@@ -33,10 +33,10 @@ const CACHORROS = [
     fotos: ["img/golden_choco.jpeg", "img/golden_choco2.jpeg",   "img/golden_choco3.jpeg"],
     caracter: "Inteligente, activo y cariñoso", },
 
-    { img: "images/maltipoo_hembra2.jpeg",
-    nombre: "Maltipoo", 
+    { img: "images/cocker2.jpeg",
+    nombre: "Cocker Spaniel Dorado", 
     detalle: "Hembra\n2 meses\n💎Precio:650.00", 
-    precio: 650, 
+    precio: 450, 
     tamano: "Pequeña", 
     video: "", 
     caracter: "Inteligente y tierno" },
