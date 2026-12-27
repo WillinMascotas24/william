@@ -64,6 +64,7 @@ const CACHORROS = [
     precio: 1000, 
     tamano: "Mediana", 
     video: "", 
+    fotos: ["img/bernedoodle4.jpeg", "img/bernedoodle3.jpeg"],
     caracter: "Amable, paciente y leal" },
 
   { img: "images/canicheapricot.jpeg",
@@ -83,12 +84,13 @@ const CACHORROS = [
     video: "",
     caracter: "Tranquilo y cariñoso" },
 
-  { img: "images/goldendoodle2.jpeg",
-    nombre: "Goldendoodle", 
-    detalle: "Macho\n2 meses", 
+  { img: "images/maltipoo2.jpeg",
+    nombre: "Maltipoo", 
+    detalle: "Hembra\n2 meses", 
     precio: 650, 
-    tamano: "Mediana", 
-    video: "goldendoodle2.mp4", 
+    tamano: "Pequeña", 
+    video: "", 
+    fotos: ["img/maltipoo3.jpeg", "img/maltipoo4.jpeg"],
     caracter: "Cariñoso y juguetón" },
 
   { img: "images/dollface.jpeg",
@@ -109,7 +111,7 @@ const CACHORROS = [
 
   { img: "images/goldendoodle_mini.jpeg",
     nombre: "Goldendoodle Mini", 
-    detalle: "Hembra\n2 meses", 
+    detalle: "Hembra\n4 meses", 
     precio: 1000, 
     tamano: "Mediana", 
     video: "", 
@@ -173,6 +175,15 @@ const CACHORROS = [
     tamano: "Pequeña", 
     video: "videos/pug.mp4", 
     caracter: "Divertido y cariñoso" },
+
+    { img: "images/maltipoo3.jpeg",
+    nombre: "Maltipoo", 
+    detalle: "Hembra\n2 meses", 
+    precio: 650, 
+    tamano: "Pequeña", 
+    video: "", 
+    fotos: ["img/maltipoo5.jpeg", "img/maltipoo6.jpeg"],
+    caracter: "Cariñoso y juguetón" },
 
   { img: "images/caniche_hembra.jpeg",
     nombre: "Caniche", 
