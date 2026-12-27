@@ -17,11 +17,10 @@ const CACHORROS = [
 
   { img: "images/bernedoodle_hembra.jpeg",
     nombre: "Bernedoodle Mini", 
-    detalle: "Hembra\n2 meses", 
+    detalle: "Macho\n2 meses", 
     precio: 1000, 
     tamano: "Mediana", 
     video: "", 
-    fotos: ["img/bernedoodle_hembra2.jpeg", "img/bernedoodle_hembra3.jpeg"],
     caracter: "Activo y sociable" },
 
   { img: "images/canichechoco.jpeg",
