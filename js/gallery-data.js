@@ -23,6 +23,14 @@ const CACHORROS = [
     video: "", 
     caracter: "Activo y sociable" },
 
+  { img: "images/basset.jpeg",
+    nombre: "Basset Hound", 
+    detalle: "Macho\n2 meses\n💎Precio:650.00", 
+    precio: 500, 
+    tamano: "Pequeña", 
+    video: "", 
+    caracter: "Extrovertido" },
+
   { img: "images/canichechoco.jpeg",
     nombre: "Caniche Chocolate Mini", 
     detalle: "Hembra\n2 meses", 
