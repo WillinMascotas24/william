@@ -23,13 +23,6 @@ const CACHORROS = [
     video: "", 
     caracter: "Activo y sociable" },
 
-  { img: "images/basset.jpeg",
-    nombre: "Basset Hound", 
-    detalle: "Macho\n2 meses\n💎Precio:650.00", 
-    precio: 500, 
-    tamano: "Pequeña", 
-    video: "", 
-    caracter: "Extrovertido" },
 
   { img: "images/canichechoco.jpeg",
     nombre: "Caniche Chocolate Mini", 
@@ -134,15 +127,6 @@ const CACHORROS = [
     video: "", 
     caracter: "Curioso y activo" },
 
-
-
-  { img: "images/maltipoohembra.jpeg",
-    nombre: "Maltipoo Apricot", 
-    detalle: "Hembra\n2 meses", 
-    precio: 800, 
-    tamano: "Pequeña", 
-    video: "", 
-    caracter: "Cariñoso y juguetón" },
 
   { img: "images/bulldog.jpeg",
     nombre: "Bulldog Fránces Vaquita", 
