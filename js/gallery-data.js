@@ -23,6 +23,14 @@ const CACHORROS = [
     video: "", 
     caracter: "Activo y sociable" },
 
+  { img: "images/rottweiler.jpeg",
+    nombre: "Rottweiler", 
+    detalle: "Macho\n2 meses", 
+    precio: 400, 
+    tamano: "Mediana", 
+    video: "", 
+    caracter: "Inteligente y tierno" },
+
 
   { img: "images/canichechoco.jpeg",
     nombre: "Caniche Chocolate Mini", 
@@ -33,7 +41,7 @@ const CACHORROS = [
     fotos: ["img/canichechoco2.jpeg", "img/canichechoco3.jpeg"],
     caracter: "Inteligente, activo y cariñoso", },
 
-    { img: "images/cocker2.jpeg",
+  { img: "images/cocker2.jpeg",
     nombre: "Cocker Spaniel Dorado", 
     detalle: "Hembra\n2 meses\n💎Precio:650.00", 
     precio: 450, 
