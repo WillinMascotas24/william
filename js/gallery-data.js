@@ -6,13 +6,13 @@ const CACHORROS = [
   // fotos es opcional: agrega imágenes adicionales al carrusel de la foto principal.
   // Ejemplo: fotos: ["img/foto-1.jpg", "img/foto-2.jpg"]
 
-    { img: "images/cocker.jpeg",
-    nombre: "Cocker Spaniel Dorado", 
+    { img: "images/rottweiler.jpeg",
+    nombre: "Rottweiler Americano", 
     detalle: "Macho\n2 meses", 
-    precio: 450, 
-    tamano: "Pequeña", 
+    precio: 420, 
+    tamano: "Mediana", 
     video: "",
-    fotos: ["img/cocker2.jpeg", "img/cocker3.jpeg"], 
+    fotos: [" "], 
     caracter: "Tranquilo y cariñoso", },
 
   { img: "images/bernedoodle_hembra.jpeg",
@@ -23,13 +23,13 @@ const CACHORROS = [
     video: "", 
     caracter: "Activo y sociable" },
 
-  { img: "images/rottweiler.jpeg",
+  { img: "images/rottweilerhembra.jpeg",
     nombre: "Rottweiler", 
-    detalle: "Macho\n2 meses", 
-    precio: 400, 
+    detalle: "Hembra\n2 meses", 
+    precio: 420, 
     tamano: "Mediana", 
     video: "", 
-    fotos: ["img/rottweiler2.jpeg", "img/rottweiler3.jpeg"],
+    fotos: [" "],
     caracter: "Inteligente y tierno" },
 
 
@@ -42,12 +42,13 @@ const CACHORROS = [
     fotos: ["img/canichechoco2.jpeg", "img/canichechoco3.jpeg"],
     caracter: "Inteligente, activo y cariñoso", },
 
-  { img: "images/cocker2.jpeg",
-    nombre: "Cocker Spaniel Dorado", 
+  { img: "images/teckel.jpeg",
+    nombre: "Teckel", 
     detalle: "Hembra\n2 meses\n💎Precio:650.00", 
-    precio: 450, 
+    precio: 250, 
     tamano: "Pequeña", 
     video: "", 
+    fotos: ["img/TECKEL2.jpeg"],
     caracter: "Inteligente y tierno" },
 
   { img: "images/american.jpeg",
@@ -177,6 +178,15 @@ const CACHORROS = [
     precio: 350, 
     tamano: "Pequeña", 
     video: "videos/pug.mp4", 
+    caracter: "Divertido y cariñoso" },
+
+  { img: "images/TECKEL2.jpeg", 
+    nombre: "Teckel", 
+    detalle: "Macho\n2 meses", 
+    precio: 250, 
+    tamano: "Pequeña", 
+    video: "", 
+    fotos: ["img/teckel23.jpeg"],
     caracter: "Divertido y cariñoso" },
 
     { img: "images/maltipoo3.jpeg",
