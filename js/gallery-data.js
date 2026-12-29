@@ -29,6 +29,7 @@ const CACHORROS = [
     precio: 400, 
     tamano: "Mediana", 
     video: "", 
+    fotos: ["img/rottweiler2.jpeg", "img/rottweiler3.jpeg"],
     caracter: "Inteligente y tierno" },
 
 
@@ -76,6 +77,15 @@ const CACHORROS = [
     fotos: ["img/bernedoodle4.jpeg", "img/bernedoodle3.jpeg"],
     caracter: "Amable, paciente y leal" },
 
+  { img: "images/pekeface2.jpeg",
+    nombre: "Gato Persa Peke Face", 
+    detalle: "Macho\n2 meses", 
+    precio: 650, 
+    tamano: "Pequeña", 
+    video: "", 
+    fotos: ["img/pekeface4.jpeg", "img/pekeface3.jpeg"],
+    caracter: "Amable, paciente y leal" },
+
   { img: "images/canicheapricot.jpeg",
     nombre: "Caniche Apricot Mini", 
     detalle: "Macho\n2 meses", 
@@ -116,12 +126,13 @@ const CACHORROS = [
     precio: 280, 
     tamano: "Pequeña", 
     video: "videos/caniche.mp4", 
+    fotos: ["img/caniche32.jpeg", "img/caniche43.jpeg"],
     caracter: "Inteligente y sociable" },
 
   { img: "images/goldendoodle_mini.jpeg",
     nombre: "Goldendoodle Mini", 
     detalle: "Hembra\n4 meses", 
-    precio: 1000, 
+    precio: 1400, 
     tamano: "Mediana", 
     video: "", 
     fotos: ["img/goldendoodle_mini2.jpeg", "img/goldendoodle_mini3.jpeg", "img/goldendoodle_mini4.jpeg"],
@@ -186,14 +197,6 @@ const CACHORROS = [
     fotos: ["img/caniche2.jpeg", "img/caniche3.jpeg"],
     caracter: "Cariñoso y tranquilo" },
 
-  { img: "images/pekeface2.jpeg",
-    nombre: "Gato Persa Peke Face", 
-    detalle: "Macho\n2 meses", 
-    precio: 650, 
-    tamano: "Pequeña", 
-    video: "", 
-    fotos: ["img/pekeface4.jpeg", "img/pekeface3.jpeg"],
-    caracter: "Amable, paciente y leal" },
 
 
 /////////////////////////////////////////////////////////
