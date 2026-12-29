@@ -11,8 +11,7 @@ const CACHORROS = [
     detalle: "Macho\n2 meses", 
     precio: 420, 
     tamano: "Mediana", 
-    video: "",
-    fotos: [" "], 
+    video: "", 
     caracter: "Tranquilo y cariñoso", },
 
   { img: "images/bernedoodle_hembra.jpeg",
@@ -29,7 +28,6 @@ const CACHORROS = [
     precio: 420, 
     tamano: "Mediana", 
     video: "", 
-    fotos: [" "],
     caracter: "Inteligente y tierno" },
 
 
