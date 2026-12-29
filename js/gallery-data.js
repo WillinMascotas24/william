@@ -40,14 +40,6 @@ const CACHORROS = [
     fotos: ["img/canichechoco2.jpeg", "img/canichechoco3.jpeg"],
     caracter: "Inteligente, activo y cariñoso", },
 
-  { img: "images/american.jpeg",
-    nombre: "American Bully Pocket", 
-    detalle: "Macho\n3 meses", 
-    precio: 650, 
-    tamano: "Mediana", 
-    video: "videos/american_bully.mp4", 
-    fotos: ["img/american2.jpeg", "img/american.jpeg", "img/american3.jpeg"],
-    caracter: "Fiel, tranquilo y protector" },
 
   { img: "images/canicherojo.jpeg",
     nombre: "Caniche Mini Rojizo", 
