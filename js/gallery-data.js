@@ -40,15 +40,6 @@ const CACHORROS = [
     fotos: ["img/canichechoco2.jpeg", "img/canichechoco3.jpeg"],
     caracter: "Inteligente, activo y cariñoso", },
 
-  { img: "images/teckel.jpeg",
-    nombre: "Teckel", 
-    detalle: "Hembra\n2 meses\n💎Precio:650.00", 
-    precio: 250, 
-    tamano: "Pequeña", 
-    video: "", 
-    fotos: ["img/TECKEL2.jpeg"],
-    caracter: "Inteligente y tierno" },
-
   { img: "images/american.jpeg",
     nombre: "American Bully Pocket", 
     detalle: "Macho\n3 meses", 
@@ -178,14 +169,7 @@ const CACHORROS = [
     video: "videos/pug.mp4", 
     caracter: "Divertido y cariñoso" },
 
-  { img: "images/TECKEL2.jpeg", 
-    nombre: "Teckel", 
-    detalle: "Macho\n2 meses", 
-    precio: 250, 
-    tamano: "Pequeña", 
-    video: "", 
-    fotos: ["img/teckel23.jpeg"],
-    caracter: "Divertido y cariñoso" },
+
 
     { img: "images/maltipoo3.jpeg",
     nombre: "Maltipoo", 
