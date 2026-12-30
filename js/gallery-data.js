@@ -41,15 +41,6 @@ const CACHORROS = [
     caracter: "Inteligente, activo y cariñoso", },
 
 
-  { img: "images/canicherojo.jpeg",
-    nombre: "Caniche Mini Rojizo", 
-    detalle: "Hembra\n2 meses", 
-    precio: 1500, 
-    tamano: "Pequeña", 
-    video: "", 
-    fotos: ["img/canicherojo2.jpeg", "img/canicherojo3.jpeg"],
-    caracter: "Social, inteligente y afectuoso" },
-
   { img: "images/bernedoodle.jpeg",
     nombre: "Bernedoodle Mini", 
     detalle: "Macho\n2 meses", 
