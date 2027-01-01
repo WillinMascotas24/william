@@ -22,15 +22,6 @@ const CACHORROS = [
     video: "", 
     caracter: "Activo y sociable" },
 
-  { img: "images/rottweilerhembra.jpeg",
-    nombre: "Rottweiler", 
-    detalle: "Hembra\n2 meses", 
-    precio: 420, 
-    tamano: "Mediana", 
-    video: "", 
-    caracter: "Inteligente y tierno" },
-
-
   { img: "images/canichechoco.jpeg",
     nombre: "Caniche Chocolate Mini", 
     detalle: "Hembra\n2 meses", 
@@ -40,25 +31,6 @@ const CACHORROS = [
     fotos: ["img/canichechoco2.jpeg", "img/canichechoco3.jpeg"],
     caracter: "Inteligente, activo y cariñoso", },
 
-
-  { img: "images/bernedoodle.jpeg",
-    nombre: "Bernedoodle Mini", 
-    detalle: "Macho\n2 meses", 
-    precio: 1000, 
-    tamano: "Mediana", 
-    video: "", 
-    fotos: ["img/bernedoodle4.jpeg", "img/bernedoodle3.jpeg"],
-    caracter: "Amable, paciente y leal" },
-
-  { img: "images/chihuahua2.jpeg",
-    nombre: "Chihuahua Cabeza de Venado", 
-    detalle: "Macho\n2 meses", 
-    precio: 320, 
-    tamano: "Pequeña", 
-    video: "", 
-    caracter: "Cariñoso y juguetón" },
-
-
   { img: "images/pekeface2.jpeg",
     nombre: "Gato Persa Peke Face", 
     detalle: "Macho\n2 meses", 
@@ -67,23 +39,6 @@ const CACHORROS = [
     video: "", 
     fotos: ["img/pekeface4.jpeg", "img/pekeface3.jpeg"],
     caracter: "Amable, paciente y leal" },
-
-  { img: "images/canicheapricot.jpeg",
-    nombre: "Caniche Apricot Mini", 
-    detalle: "Macho\n2 meses", 
-    precio: 1000, 
-    tamano: "Pequeña", 
-    video: "", 
-    fotos: ["img/canicheapricot2.jpeg", "img/canicheapricot3.jpeg"],
-    caracter: "Leal y tierno", },
-
-  { img: "images/pekeface.jpeg",
-    nombre: "Gato Persa Peke Face", 
-    detalle: "Hembra\n2 meses", 
-    precio: 650, 
-    tamano: "Pequeña", 
-    video: "",
-    caracter: "Tranquilo y cariñoso" },
 
   { img: "images/maltipoo2.jpeg",
     nombre: "Maltipoo", 
@@ -102,14 +57,6 @@ const CACHORROS = [
     video: "videos/dollface.mp4", 
     caracter: "Cariñoso y tranquilo" },
 
-  { img: "images/canichehembra.jpeg",
-    nombre: "Caniche", 
-    detalle: "Hembra\n2 meses\n💎Precio:280.00", 
-    precio: 280, 
-    tamano: "Pequeña", 
-    video: "videos/caniche.mp4", 
-    fotos: ["img/caniche32.jpeg", "img/caniche43.jpeg"],
-    caracter: "Inteligente y sociable" },
 
   { img: "images/goldendoodle_mini.jpeg",
     nombre: "Goldendoodle Mini", 
@@ -159,17 +106,6 @@ const CACHORROS = [
     tamano: "Pequeña", 
     video: "videos/pug.mp4", 
     caracter: "Divertido y cariñoso" },
-
-
-
-    { img: "images/maltipoo3.jpeg",
-    nombre: "Maltipoo", 
-    detalle: "Hembra\n2 meses", 
-    precio: 650, 
-    tamano: "Pequeña", 
-    video: "", 
-    fotos: ["img/maltipoo5.jpeg", "img/maltipoo6.jpeg"],
-    caracter: "Cariñoso y juguetón" },
 
   { img: "images/caniche_hembra.jpeg",
     nombre: "Caniche", 
