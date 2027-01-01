@@ -50,6 +50,15 @@ const CACHORROS = [
     fotos: ["img/bernedoodle4.jpeg", "img/bernedoodle3.jpeg"],
     caracter: "Amable, paciente y leal" },
 
+  { img: "images/chihuahua2.jpeg",
+    nombre: "Chihuahua Cabeza de Venado", 
+    detalle: "Macho\n2 meses", 
+    precio: 320, 
+    tamano: "Pequeña", 
+    video: "", 
+    caracter: "Cariñoso y juguetón" },
+
+
   { img: "images/pekeface2.jpeg",
     nombre: "Gato Persa Peke Face", 
     detalle: "Macho\n2 meses", 
@@ -128,13 +137,12 @@ const CACHORROS = [
     video: "videos/bulldog.mp4", 
     caracter: "Tranquilo y divertido" },
 
-  { img: "images/maltipoo_hembra.jpeg",
-    nombre: "Maltipoo", 
+  { img: "images/chihuahua.jpeg",
+    nombre: "Chihuahua Cabeza de Venado", 
     detalle: "Hembra\n2 meses", 
-    precio: 650, 
+    precio: 320, 
     tamano: "Pequeña", 
-    video: "videos/maltipoo.mp4", 
-    fotos: ["img/maltipoo_hembra2.jpeg", "img/maltipoo_hembra3.jpeg"],
+    video: "", 
     caracter: "Cariñoso y juguetón" },
 
   { img: "images/goldendoodle.jpeg", 
