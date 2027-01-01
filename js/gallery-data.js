@@ -92,13 +92,6 @@ const CACHORROS = [
     video: "", 
     caracter: "Cariñoso y juguetón" },
 
-  { img: "images/goldendoodle.jpeg", 
-    nombre: "Goldendoodle", 
-    detalle: "Macho\n2 meses", 
-    precio: 650, 
-    tamano: "Mediana", video: "", 
-    caracter: "Sociable y inteligente" },
-
   { img: "images/pug.jpeg", 
     nombre: "Pug", 
     detalle: "Macho\n2 meses", 
@@ -115,6 +108,13 @@ const CACHORROS = [
     video: "", 
     fotos: ["img/caniche2.jpeg", "img/caniche3.jpeg"],
     caracter: "Cariñoso y tranquilo" },
+
+  { img: "images/goldendoodle.jpeg", 
+    nombre: "Goldendoodle", 
+    detalle: "Macho\n2 meses", 
+    precio: 650, 
+    tamano: "Mediana", video: "", 
+    caracter: "Sociable y inteligente" },
 
 
 
